@@ -109,6 +109,7 @@ export default function App() {
           </nav>
           <div className="flex items-center gap-2">
             <a href={getAppUrl("/auth")} className="hidden whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium transition-colors hover:bg-secondary sm:inline-flex">Sign In</a>
+            <a href={getAppUrl("/auth?mode=signup")} className="hidden whitespace-nowrap rounded-full border border-border px-4 py-2 text-sm font-medium transition-colors hover:bg-secondary sm:inline-flex">Sign Up</a>
             <a href={getAppUrl("/portal/new")} className="hidden whitespace-nowrap items-center gap-2 rounded-full bg-ink px-4 py-2 text-sm font-medium text-ink-foreground transition-colors hover:bg-primary sm:inline-flex">
               Submit a Proposal <ArrowRight className="h-3.5 w-3.5" />
             </a>
@@ -124,9 +125,10 @@ export default function App() {
                 <li key={n.id}><a href={`#${n.id}`} onClick={() => setOpen(false)} className="block border-b border-border py-4 text-2xl">{n.label}</a></li>
               ))}
             </ul>
-            <div className="mt-4 flex gap-2">
+            <div className="mt-4 flex flex-wrap gap-2">
               <a href={getAppUrl("/auth")} onClick={() => setOpen(false)} className="flex-1 rounded-full border border-border py-3 text-center text-sm font-medium">Sign In</a>
-              <a href={getAppUrl("/portal/new")} onClick={() => setOpen(false)} className="flex-1 rounded-full bg-ink py-3 text-center text-sm font-medium text-ink-foreground">Submit a Proposal</a>
+              <a href={getAppUrl("/auth?mode=signup")} onClick={() => setOpen(false)} className="flex-1 rounded-full border border-border py-3 text-center text-sm font-medium">Sign Up</a>
+              <a href={getAppUrl("/portal/new")} onClick={() => setOpen(false)} className="w-full rounded-full bg-ink py-3 text-center text-sm font-medium text-ink-foreground">Submit a Proposal</a>
             </div>
           </nav>
         )}
@@ -290,6 +292,9 @@ export default function App() {
                 <a href={getAppUrl("/auth")} className="inline-flex items-center gap-2 rounded-full bg-ink-foreground px-6 py-3.5 text-sm font-medium text-ink transition-colors hover:bg-primary hover:text-primary-foreground">
                   Sign In
                 </a>
+                <a href={getAppUrl("/auth?mode=signup")} className="inline-flex items-center gap-2 rounded-full border border-ink-foreground/30 px-6 py-3.5 text-sm font-medium transition-colors hover:border-ink-foreground">
+                  Sign Up
+                </a>
                 <a href={getAppUrl("/portal/new")} className="inline-flex items-center gap-2 rounded-full border border-ink-foreground/30 px-6 py-3.5 text-sm font-medium transition-colors hover:border-ink-foreground">
                   Submit a Proposal <ArrowRight className="h-4 w-4" />
                 </a>
@@ -376,6 +381,7 @@ export default function App() {
               <p className="eyebrow text-muted-foreground">Researchers</p>
               <ul className="mt-4 space-y-2 text-sm">
                 <li><a href={getAppUrl("/auth")} className="hover:text-primary">Sign In</a></li>
+                <li><a href={getAppUrl("/auth?mode=signup")} className="hover:text-primary">Sign Up</a></li>
                 <li><a href={getAppUrl("/portal/new")} className="hover:text-primary">Submit a Proposal</a></li>
               </ul>
             </div>
