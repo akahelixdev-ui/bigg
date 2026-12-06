@@ -1,0 +1,30 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/auth",
+      "destination": "https://app-bigg.akahelix.com/auth",
+      "permanent": false
+    },
+    {
+      "source": "/portal",
+      "destination": "https://app-bigg.akahelix.com/portal",
+      "permanent": false
+    },
+    {
+      "source": "/portal/:path*",
+      "destination": "https://app-bigg.akahelix.com/portal/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/admin",
+      "destination": "https://app-bigg.akahelix.com/admin",
+      "permanent": false
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "https://app-bigg.akahelix.com/admin/:path*",
+      "permanent": false
+    }
+  ]
+}
