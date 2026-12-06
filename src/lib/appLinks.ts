@@ -1,4 +1,4 @@
-const DEFAULT_PROD_APP_URL = "https://bigg-app.vercel.app";
+const DEFAULT_PROD_APP_URL = "https://app-bigg.akahelix.com";
 
 /** Build a link into the separate `.app` researcher portal using `VITE_APP_URL` when configured. */
 export function getAppUrl(path = "/portal"): string {
